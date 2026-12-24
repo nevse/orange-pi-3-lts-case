@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Корпус для Orange Pi 3 LTS</title>
+<meta name="claude:search" content="Рекламная страница самодельного 3D-печатного корпуса с сотовой решёткой для платы Orange Pi 3 LTS. Показывает корпус снаружи и в разборе, даёт покрутить и разобрать 3D-модель, сравнивает два вентилятора 30 мм и собирает список деталей для покупки, который меняется вместе с выбором вентилятора и копируется кнопкой. Оранжевый фон, крупные рендеры. Лендинг, product page, BOM, shopping list.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Tektur:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17120f);--ink:light-dark(#1d1511,#f7efe7);--dim:light-dark(#65574d,#b9aa9d);--line:light-dark(#dccfc4,#43372f);--blue:light-dark(#1756a6,#8dbbf5);--or:#ff8a1f;--on:#1d1511}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,b.n{font-family:Tektur,"Golos Text",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,56px)}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:22px}
+p{margin:0;max-width:62ch}a{color:var(--blue);text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.or{background:var(--or);color:var(--on)}.or a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;font-weight:500}nav b{font-family:Tektur,sans-serif;margin-right:auto}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+#top{padding-top:14px;padding-bottom:0}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:center;padding:clamp(20px,3vw,44px) 0 clamp(32px,4vw,56px)}
+.hero p{font-size:19px;margin:20px 0 28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:#1d1511;color:#fff!important;font:600 17px "Golos Text",system-ui,sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:#3b2c23}.files .btn{background:var(--or);color:#1d1511!important}.files .btn:hover{background:#ffa14a}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.or :focus-visible{outline-color:#1d1511}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:2px solid #1d1511;padding:20px 0 32px}.facts b{display:block;font-size:clamp(25px,3vw,38px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);align-items:center}
+.ex{position:relative;background:var(--or);border-radius:10px;padding:28px 0;color:var(--on)}.ex img{width:64%;margin-left:4%}
+.ex ol{list-style:none;margin:0;padding:0;position:absolute;inset:28px 3% 28px 70%}.ex li{position:absolute;transform:translateY(-50%);font-weight:600;line-height:1.2;font-size:clamp(14px,1.5vw,17px)}
+.why{display:grid;gap:24px;margin-top:28px}.why h3{margin-bottom:6px}
+.stage{position:relative;margin-top:28px;background:var(--or);border-radius:10px;overflow:hidden;height:clamp(360px,56vw,640px);color:var(--on)}.stage canvas{display:block;cursor:grab}.stage canvas:active{cursor:grabbing}#view{position:absolute;inset:0}#viewmsg{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;margin:auto}
+.zoom{position:absolute;right:14px;top:14px;display:grid;gap:8px}.zoom button{width:44px;height:44px;border:0;border-radius:6px;background:#1d1511;color:#fff;font:600 22px/1 "Golos Text",system-ui,sans-serif;cursor:pointer}.zoom button:hover{background:#3b2c23}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;margin-top:16px}.ctl label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.ctl input{accent-color:#d9660a}.ctl [type=checkbox]{width:20px;height:20px;margin:0}.ctl [type=range]{width:min(260px,50vw)}
+.files{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(32px,4vw,56px)}figure{margin:0}.pics div{background:var(--or);border-radius:10px;padding:24px;height:clamp(230px,32vw,410px);display:grid;place-items:center}.pics img{max-height:100%;width:auto;object-fit:contain;min-height:0}figcaption{margin-top:10px;color:var(--dim)}
+.lead{margin-top:14px;color:var(--dim)}
+.fans{border:0;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fans label{display:flex;flex-direction:column;gap:14px;border:2px solid var(--line);border-radius:10px;padding:24px;cursor:pointer}.fans label:has(:checked){border-color:var(--or);background:light-dark(#fff4e8,#2b1d12)}.fans label:has(:focus-visible){outline:3px solid var(--blue);outline-offset:3px}
+.pick{display:flex;gap:10px;align-items:center;font-weight:600}.pick input{width:22px;height:22px;accent-color:#d9660a;margin:0}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 18px;margin:0}dt{color:var(--dim)}dd{margin:0;font-weight:500}
+.fans p{font-size:16px}
+.buy{list-style:none;margin:28px 0;padding:0;border-top:2px solid var(--ink)}.buy li{display:grid;grid-template-columns:76px minmax(0,5fr) minmax(0,6fr);gap:4px 20px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}.buy .q{font:700 21px Tektur,sans-serif}.buy strong{font-weight:600}.buy span:last-child{color:var(--dim);font-size:16px}
+body:has(#fan-sunon:checked) .g,body:has(#fan-gds:checked) .s{display:none}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}#buy .btn{background:var(--or);color:#1d1511!important}#buy .btn:hover{background:#ffa14a}
+.steps{margin:24px 0 0;padding-left:24px;display:grid;gap:10px;max-width:68ch}.steps li::marker{font-weight:700}
+footer{font-size:15px}
+@media(max-width:800px){.hero,.two,.fans{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pics{grid-template-columns:minmax(0,1fr)}.buy li{grid-template-columns:60px minmax(0,1fr)}.buy span:last-child{grid-column:2}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band or" id="top"><div class="in">
+<nav aria-label="Разделы"><b>Корпус 3 LTS</b><a href="#model">3D-модель</a><a href="#inside">Устройство</a><a href="#fans">Вентилятор</a><a href="#buy">Что купить</a></nav>
+<div class="hero"><div><h1>Корпус для Orange&nbsp;Pi&nbsp;3&nbsp;LTS, открытый воздуху с пяти сторон</h1>
+<p>Соты на крыше, на дне и на трёх стенках. Внутри место под вентилятор 30 мм, прямо над процессором. Печатается без поддержек.</p>
+<a class="btn" href="#buy">Что нужно купить</a></div>
+<img src="img/hero.webp" width="1269" height="898" alt="Рендер корпуса: белая крышка в сотах, тёмное основание на ножках, видны порты HDMI, аудио, USB и Ethernet"></div>
+<div class="facts"><div><b class="n">69 см²</b>открытой решётки</div><div><b class="n">368</b>ячеек, целых и подрезанных</div><div><b class="n">30 мм</b>вентилятор внутри</div><div><b class="n">90 × 61 × 32</b>мм вместе с ножками</div></div>
+</div></header>
+
+<main>
+<section class="band" id="model" style="padding-bottom:0"><div class="in"><h2>Покрутите корпус</h2>
+<p class="lead">Тяните мышью или пальцем. Масштаб меняют кнопки, щипок на трекпаде или колесо с Ctrl.</p>
+<div class="stage"><div id="view" tabindex="0" role="img" aria-label="3D-модель корпуса, вращается мышью и стрелками"></div><p id="viewmsg">Загружаю модель…</p>
+<div class="zoom"><button id="zin" type="button" aria-label="Приблизить">+</button><button id="zout" type="button" aria-label="Отдалить">−</button><button id="home" type="button" aria-label="Вернуть исходный вид" title="Исходный вид">⟲</button></div></div>
+<div class="ctl"><label>Разобрать <input type="range" id="explode" min="0" max="100" value="0"></label>
+<label><input type="checkbox" id="p-lid" data-part="lid" checked>Крышка</label><label><input type="checkbox" id="p-fan" data-part="fan" checked>Вентилятор</label><label><input type="checkbox" id="p-board" data-part="board" checked>Плата</label><label><input type="checkbox" id="p-base" data-part="base" checked>Основание</label><label><input type="checkbox" id="p-feet" data-part="feet" checked>Ножки</label></div>
+<div class="files"><a class="btn" href="stl/lid.stl" download>Крышка, STL</a><a class="btn" href="stl/base.stl" download>Основание, STL</a><a class="btn" href="stl/feet_x4.stl" download>Ножки, STL</a></div>
+</div></section>
+
+<section class="band" id="inside"><div class="in"><div class="two">
+<div class="ex"><img src="img/exploded.webp" width="832" height="1400" alt="Корпус в разборе: крышка, вентилятор, плата, основание, ножки">
+<ol><li style="top:14%">Крышка</li><li style="top:32%">Вентилятор 30×30×10</li><li style="top:55%">Orange Pi 3 LTS</li><li style="top:76%">Основание</li><li style="top:91%">Ножки, 5 мм</li></ol></div>
+<div><h2>Шесть печатных деталей и четыре винта</h2>
+<div class="why">
+<div><h3>Воздух проходит насквозь</h3><p>Вентилятор тянет холодный воздух через крышу и дует на процессор. Тёплый уходит через стенки и дно, а ножки не дают столу закрыть нижнюю решётку.</p></div>
+<div><h3>Порты на месте</h3><p>Вырезы сделаны по чертежам производителя для платы V1.4: Type-C, HDMI, аудио, три USB, Ethernet, microSD и ИК-приёмник. К гребёнке GPIO есть прорезь в крышке.</p></div>
+<div><h3>Всё держат одни и те же винты</h3><p>Четыре винта снизу проходят через ножки, основание и плату и вкручиваются в крышку. Вставные гайки не нужны.</p></div>
+</div></div></div>
+<div class="pics"><figure><div><img src="img/inside.webp" width="1140" height="901" loading="lazy" alt="Крышка изнутри с вентилятором под сотами"></div><figcaption>Крышка изнутри: вентилятор прижат к решётке.</figcaption></figure>
+<figure><div><img src="img/ports.webp" width="958" height="627" loading="lazy" alt="Вид со стороны питания: Type-C, вырез под карту и отверстие кнопки"></div><figcaption>Сторона питания: Type-C, microSD и кнопка, которую нажимают ручкой через отверстие.</figcaption></figure></div>
+</div></section>
+
+<section class="band" id="fans" style="padding-top:0"><div class="in"><h2>Выберите вентилятор</h2>
+<p class="lead">Оба на 5 В и размером 30×30×10 мм. Список покупок ниже подстроится под выбор.</p>
+<fieldset class="fans" aria-label="Вентилятор">
+<label><span class="pick"><input type="radio" name="fan" id="fan-sunon" checked>Получше: тише и с точным даташитом</span><h3>Sunon MF30100V1-1000U-A99</h3>
+<dl><dt>Шум</dt><dd>23 дБА</dd><dt>Поток</dt><dd>5,5 CFM</dd><dt>Обороты</dt><dd>11 000 об/мин</dd><dt>Ток</dt><dd>0,12 А</dd><dt>Подшипник</dt><dd>Vapo, 70 000 ч при 40 °C</dd><dt>Разъём</dt><dd>нет, голые провода 145 мм</dd><dt>Цена</dt><dd>около 5–10 $</dd></dl>
+<p>Крепится на три винта: четвёртый угол занят проводами. Шаг отверстий 24 мм подтверждён чертежом.</p></label>
+<label><span class="pick"><input type="radio" name="fan" id="fan-gds">Подешевле: сразу с разъёмом</span><h3>GDSTIME 3010, 5 В, Dual Ball</h3>
+<dl><dt>Шум</dt><dd>до 29,8 дБА</dd><dt>Поток</dt><dd>1,9–5,1 CFM, продавцы пишут разное</dd><dt>Обороты</dt><dd>5 000–12 000 об/мин, зависит от версии</dd><dt>Ток</dt><dd>0,15 А</dd><dt>Подшипник</dt><dd>два шариковых</dd><dt>Разъём</dt><dd>XH2.54, 2 контакта</dd><dt>Цена</dt><dd>около 3 $, по данным 2025 года</dd></dl>
+<p>Берите именно версию на 5 В: под тем же именем продают 12 и 24 В. Шаг отверстий уточните у продавца, нужен 24 мм.</p></label>
+</fieldset></div></section>
+
+<section class="band" id="buy" style="padding-top:0"><div class="in"><h2>Что нужно купить</h2>
+<ul class="buy" id="list">
+<li class="s"><span class="q">1 шт.</span><strong>Вентилятор Sunon MF30100V1-1000U-A99</strong><span>5 В, 30×30×10 мм. <a href="https://www.tme.com/us/en-us/details/mf30100v1-a99-a/dc5v-fans/sunon/mf30100v1-1000u-a99/">TME</a>, <a href="https://us.rs-online.com/product/sunon-fans/mf30100v1-1000u-a99/71241487/">RS</a>, <a href="https://www.sunonusa.com/wp-content/uploads/2026/10/MF30100V1-1000U-A99D03035810G-01-1.pdf">даташит</a></span></li>
+<li class="g"><span class="q">1 шт.</span><strong>Вентилятор GDSTIME 3010, 5 В, Dual Ball</strong><span>30×30×10 мм, разъём XH2.54. <a href="https://www.amazon.com/Gdstime-30x30x10mm-Brushless-Cooling-Bearing/dp/B075QYDZN2">Amazon</a>, <a href="https://www.ebay.com/itm/115574211476">eBay</a></span></li>
+<li class="s"><span class="q">2 шт.</span><strong>Провод с гнездом Dupont 2,54 мм</strong><span>Припаять к проводам вентилятора, чтобы надеть на GPIO</span></li>
+<li class="s"><span class="q">3 шт.</span><strong>Винт M2.5×16, потайная головка, и гайка M2.5</strong><span>Крепят вентилятор, головка ложится вровень с крышкой. Подойдут и M3×16</span></li>
+<li class="g"><span class="q">4 шт.</span><strong>Винт M2.5×16, потайная головка, и гайка M2.5</strong><span>Крепят вентилятор, головка ложится вровень с крышкой. Подойдут и M3×16</span></li>
+<li><span class="q">4 шт.</span><strong>Винт M3×20, потайная головка</strong><span>Стягивают корпус снизу через ножки</span></li>
+<li><span class="q">1 шт.</span><strong>Радиатор до 15×15 мм, высотой не больше 5 мм</strong><span>На процессор. Выше нельзя: до вентилятора всего 6 мм</span></li>
+<li><span class="q">1 шт.</span><strong>Теплопроводящий скотч или клей</strong><span>Если на радиаторе нет своего клейкого слоя</span></li>
+<li><span class="q">≈ 35 г</span><strong>Пластик PETG</strong><span>На все детали. PLA хуже держит нагрев</span></li>
+</ul>
+<div class="row"><button class="btn" id="copy" type="button">Скопировать список</button><span id="msg" role="status"></span></div>
+<p class="lead">Нет в списке самой платы, блока питания 5 В / 3 А с Type-C и карты microSD. Цены найдены в декабре 2026 года в каталогах магазинов и могли измениться.</p>
+</div></section>
+
+<section class="band or"><div class="in two" style="align-items:start"><div><h2>Сборка</h2>
+<ol class="steps"><li>Напечатайте основание, крышку и четыре ножки. Детали уже повёрнуты как надо, поддержки не нужны.</li><li>Наклейте радиатор на процессор.</li><li>Прикрутите вентилятор к крышке изнутри так, чтобы он дул на плату.</li><li>Подключите питание к GPIO: красный провод на контакт 4 (5 В), чёрный на контакт 6 (GND).</li><li>Положите плату в основание, наденьте крышку и стяните винтами снизу через ножки.</li></ol></div>
+<div><h2>Пока это прототип</h2><p style="margin-top:24px">На странице рендеры, а не фотографии. Посадка проверена на 3D-модели платы: детали не пересекаются, штекеры проходят. На настоящей плате корпус ещё не примеряли.</p><p style="margin-top:14px">Высоты разъёмов взяты не из чертежа, поэтому перед печатью измерьте двойной USB: под него оставлено 16,6 мм над платой.</p></div></div></section>
+</main>
+<footer class="band" style="padding-block:28px"><div class="in row"><span style="margin-right:auto">Самодельный проект, не связан с производителем Orange Pi. Модель сделана в <a href="https://github.com/build123d/build123d">build123d</a>.</span><a href="#top">Наверх</a></div></footer>
+<script>
+{
+const btn=document.getElementById('copy'),msg=document.getElementById('msg');
+btn.addEventListener('click',async()=>{
+  const rows=[...document.querySelectorAll('#list li')].filter(li=>li.offsetParent!==null);
+  const text=rows.map(li=>`${li.children[0].textContent} — ${li.children[1].textContent}`).join('\n');
+  try{await navigator.clipboard.writeText(text);msg.textContent='Список скопирован'}
+  catch{msg.textContent='Не удалось скопировать, выделите список вручную'}
+});
+}
+</script>
+<script src="vendor/three.min.js"></script><script src="vendor/OrbitControls.js"></script><script src="model.js"></script><script src="viewer.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+# generated: python case.py, render.py, web/build_model.py
+out/
+web/model.js
+web/stl/
+_site/
